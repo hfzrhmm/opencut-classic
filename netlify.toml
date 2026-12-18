@@ -1,0 +1,9 @@
+# Pett fork: deploy only the web editor (apps/web) to Netlify
+[build]
+  base = "apps/web"
+  command = "bun run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  NEXT_TELEMETRY_DISABLED = "1"
