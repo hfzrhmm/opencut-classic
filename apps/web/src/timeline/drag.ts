@@ -15,6 +15,8 @@ export interface MediaDragData extends BaseDragData {
 export interface TextDragData extends BaseDragData {
 	type: "text";
 	content: string;
+	/** Optional preset params (Pett presets) applied on drop. */
+	params?: Partial<ParamValues>;
 }
 
 export interface StickerDragData extends BaseDragData {
